@@ -36,3 +36,5 @@ Thumbs.db
 *.tmp
 *.bak
 *.cache
+# Paid product files (sold PDFs) - never commit
+private/products/
